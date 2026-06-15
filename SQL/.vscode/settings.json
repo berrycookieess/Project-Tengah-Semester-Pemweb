@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Devita Adhani\\Downloads\\mariadb-java-client-3.5.8.jar"
+    ]
+}

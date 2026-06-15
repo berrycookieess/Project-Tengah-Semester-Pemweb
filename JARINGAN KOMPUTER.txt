@@ -1,0 +1,24 @@
+JARINGAN KOMPUTER 
+storage tradisional
+1. hard disk local
+2. server internal
+3. data center sendiri
+
+keterbatasan : kapasitas terbatas, mahal, sulit sacling
+
+cloud
+penyimpanann data di server cloud, data disimpan di data center global
+keunggulan : 
+1. skalabilitas elastis
+2. akses darimana saja
+3. biaya sesuai
+4. dikelola provider
+
+- object storage : menyimpan file besar, vbackup, dan multimedia
+- block storage : database, sistem operasi, virtual machine
+- file storage : sharing data dan document management
+
+
+PEMROGRAMAN WEB
+Dom (Document Object Model) : menjembatani HTML Sytatis dnegan Logika dinamis, mengubah isi halaman
+
